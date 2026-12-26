@@ -1,0 +1,36 @@
+/* 隐私政策和支持页共用。底色是明信片的相纸色，强调色是行程的砖红；深色跟着系统 */
+:root {
+  --paper: #f7f3ea;
+  --ink: #2b2622;
+  --ink-2: #6b625a;
+  --accent: #c2502e;
+  --rule: #e2dacb;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #16201f;
+    --ink: #ece6dc;
+    --ink-2: #a9a196;
+    --accent: #e27752;
+    --rule: #2c3a38;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+}
+main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+.lang { font-size: 15px; color: var(--ink-2); }
+article + article { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--rule); }
+h1 { font-size: 30px; line-height: 1.25; margin: 24px 0 4px; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+h3 { font-size: 17px; margin: 24px 0 4px; }
+p, ul { margin: 0 0 12px; }
+li { margin-bottom: 6px; }
+.date { color: var(--ink-2); font-size: 15px; }
+.lead { font-size: 19px; margin: 20px 0; }
+a { color: var(--accent); }
